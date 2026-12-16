@@ -58,7 +58,7 @@ def main():
         for page in payload.get("results", []):
             props = page.get("properties", {})
             row = {
-                "交易명": plain_text(props.get("거래명")),
+                "거래명": plain_text(props.get("거래명")),
                 "거래일": plain_text(props.get("거래일")),
                 "종목": plain_text(props.get("종목")),
                 "거래유형": plain_text(props.get("거래유형")),
