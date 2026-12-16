@@ -1,6 +1,55 @@
 {
   "source": "Notion YUPI Trading Log",
   "data_source_id": "438f645a-339e-81a3-adf7-000bcf554819",
-  "record_count": 0,
-  "records": []
+  "record_count": 4,
+  "records": [
+    {
+      "거래명": "[시연용] AAPL 일부 매도",
+      "거래일": "2026-12-12",
+      "종목": "AAPL",
+      "거래유형": "매도",
+      "수량": 4,
+      "거래단가": 230,
+      "수수료": 1,
+      "메모": "시연용 가상 거래 — 실현손익 계산 검증. USD 기준.",
+      "notion_page_id": "438f645a-339e-8114-8aa9-d94b39d5c7d1",
+      "notion_url": "https://app.notion.com/p/AAPL-438f645a339e81148aa9d94b39d5c7d1"
+    },
+    {
+      "거래명": "[시연용] QQQ 매수",
+      "거래일": "2026-12-12",
+      "종목": "QQQ",
+      "거래유형": "매수",
+      "수량": 2,
+      "거래단가": 500,
+      "수수료": 1,
+      "메모": "시연용 가상 거래 — 종목별 자산 비중 계산 검증. USD 기준.",
+      "notion_page_id": "438f645a-339e-8129-b476-f2f37cedca70",
+      "notion_url": "https://app.notion.com/p/QQQ-438f645a339e8129b476f2f37cedca70"
+    },
+    {
+      "거래명": "[시연용] AAPL 1차 매수",
+      "거래일": "2026-12-10",
+      "종목": "AAPL",
+      "거래유형": "매수",
+      "수량": 10,
+      "거래단가": 200,
+      "수수료": 1,
+      "메모": "시연용 가상 거래 — 실제 투자 내역 아님. USD 기준.",
+      "notion_page_id": "438f645a-339e-81a5-af8d-ef18829382cf",
+      "notion_url": "https://app.notion.com/p/AAPL-1-438f645a339e81a5af8def18829382cf"
+    },
+    {
+      "거래명": "[시연용] AAPL 2차 매수",
+      "거래일": "2026-12-11",
+      "종목": "AAPL",
+      "거래유형": "매수",
+      "수량": 5,
+      "거래단가": 220,
+      "수수료": 1,
+      "메모": "시연용 가상 거래 — 평균 매입단가 계산 검증. USD 기준.",
+      "notion_page_id": "438f645a-339e-81bb-b619-f87d95f4b542",
+      "notion_url": "https://app.notion.com/p/AAPL-2-438f645a339e81bbb619f87d95f4b542"
+    }
+  ]
 }
