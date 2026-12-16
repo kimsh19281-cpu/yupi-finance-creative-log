@@ -49,6 +49,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html charts/\n          if [ -f data/notion_trades.json ]; then git add data/notion_trades.json; fi
+          git add index.html charts/
+          if [ -f data/notion_trades.json ]; then
+            git add data/notion_trades.json
+          fi
           git diff --cached --quiet || git commit -m "Update dashboard"
           git push
