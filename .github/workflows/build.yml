@@ -17,6 +17,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      NOTION_DATA_SOURCE_ID: ${{ secrets.NOTION_DATA_SOURCE_ID }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -36,10 +39,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Sync Notion trading log
-        if: ${{ secrets.NOTION_TOKEN != '' && secrets.NOTION_DATA_SOURCE_ID != '' }}
-        env:
-          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-          NOTION_DATA_SOURCE_ID: ${{ secrets.NOTION_DATA_SOURCE_ID }}
+        if: ${{ env.NOTION_TOKEN != '' && env.NOTION_DATA_SOURCE_ID != '' }}
         run: python scripts/sync_notion.py
 
       - name: Generate dashboard and charts
