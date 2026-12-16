@@ -1,13 +1,13 @@
 {
   "source": "Yahoo Finance chart endpoint (unofficial; may be delayed)",
-  "fetched_at": "2026-12-16T21:00:51.973422+00:00",
+  "fetched_at": "2026-12-16T22:00:05.353755+00:00",
   "quotes": {
     "AAPL": {
-      "price": 326.4,
+      "price": 326.57,
       "currency": "USD",
       "exchange": "NMS",
       "short_name": "Apple Inc.",
-      "market_time": "2026-12-16T21:00:00+00:00",
+      "market_time": "2026-12-16T21:00:01+00:00",
       "history": [
         {
           "date": "2025-12-17",
@@ -1011,7 +1011,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 326.3999938964844
+          "close": 326.57000732421875
         }
       ]
     },
