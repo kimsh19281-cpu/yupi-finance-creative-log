@@ -8,6 +8,7 @@ on:
     paths:
       - 'data/**'
       - 'src/**'
+      - 'scripts/**'
       - '.github/workflows/**'
 
 permissions:
@@ -34,6 +35,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Sync Notion trading log
+        if: ${{ secrets.NOTION_TOKEN != '' && secrets.NOTION_DATA_SOURCE_ID != '' }}
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATA_SOURCE_ID: ${{ secrets.NOTION_DATA_SOURCE_ID }}
+        run: python scripts/sync_notion.py
+
       - name: Generate dashboard and charts
         run: python src/build_dashboard.py
 
@@ -41,6 +49,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html charts/
+          git add index.html charts/ data/notion_trades.json
           git diff --cached --quiet || git commit -m "Update dashboard"
           git push
