@@ -1,0 +1,41 @@
+
+name: Build YUPI dashboard
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 * * * *'
+  push:
+    paths:
+      - 'data/**'
+      - 'src/**'
+      - '.github/workflows/**'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate dashboard and charts
+        run: python src/build_dashboard.py
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html charts/
+          git diff --cached --quiet || git commit -m "Update dashboard"
+          git push
