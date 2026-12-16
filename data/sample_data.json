@@ -2,13 +2,13 @@
   "settings": {
     "currency": "KRW",
     "initial_investment": 10000000,
-    "data_notice": "모든 투자·수입·지출 데이터는 대시보드 기능 시연을 위한 가상 데이터입니다."
+    "data_notice": "모든 투자 가격 및 수입·지출 내역은 프로젝트 기능 시연을 위한 가상 데이터이며 실제 금융 시세가 아닙니다."
   },
   "investments": [
     {
       "ticker": "SIM-SP500",
-      "name": "YUPI 미국S&P500 ETF",
-      "category": "해외ETF",
+      "name": "YUPI 미국 S&P500 ETF",
+      "category": "해외 ETF",
       "quantity": 20,
       "buy_price": 50000,
       "current_price": 53500
@@ -16,15 +16,23 @@
     {
       "ticker": "SIM-NASDAQ",
       "name": "YUPI 나스닥100 ETF",
-      "category": "해외ETF",
+      "category": "해외 ETF",
       "quantity": 12,
       "buy_price": 70000,
       "current_price": 74200
     },
     {
+      "ticker": "SIM-US-STOCK",
+      "name": "YUPI 글로벌 테크 주식",
+      "category": "해외 주식",
+      "quantity": 8,
+      "buy_price": 85000,
+      "current_price": 91000
+    },
+    {
       "ticker": "SIM-KOSPI",
       "name": "YUPI 코스피200 ETF",
-      "category": "국내ETF",
+      "category": "국내 ETF",
       "quantity": 30,
       "buy_price": 30000,
       "current_price": 31200
@@ -32,18 +40,26 @@
     {
       "ticker": "SIM-TECH",
       "name": "YUPI 테크놀로지",
-      "category": "국내종목",
+      "category": "국내 주식",
       "quantity": 15,
       "buy_price": 42000,
       "current_price": 39800
     },
     {
       "ticker": "SIM-BOND",
-      "name": "YUPI 안정채권 ETF",
-      "category": "국내ETF",
+      "name": "YUPI 안정 채권 ETF",
+      "category": "채권 ETF",
       "quantity": 25,
       "buy_price": 20000,
       "current_price": 20300
+    },
+    {
+      "ticker": "SIM-DEPOSIT",
+      "name": "YUPI 정기예금",
+      "category": "예금",
+      "quantity": 1,
+      "buy_price": 1000000,
+      "current_price": 1015000
     }
   ],
   "transactions": [
@@ -52,105 +68,184 @@
       "type": "income",
       "category": "커미션",
       "description": "일러스트 외주",
-      "amount": 450000
+      "amount": 450000,
+      "domain": "creative"
     },
     {
       "date": "2026-01-12",
       "type": "income",
       "category": "굿즈 판매",
       "description": "온라인 굿즈 판매",
-      "amount": 180000
+      "amount": 180000,
+      "domain": "creative"
     },
     {
       "date": "2026-01-15",
       "type": "expense",
       "category": "생활비",
       "description": "식비 및 교통비",
-      "amount": 220000
+      "amount": 220000,
+      "domain": "personal"
     },
     {
       "date": "2026-02-03",
       "type": "income",
       "category": "커미션",
       "description": "캐릭터 일러스트",
-      "amount": 620000
+      "amount": 620000,
+      "domain": "creative"
     },
     {
       "date": "2026-02-10",
       "type": "income",
       "category": "굿즈 판매",
       "description": "행사 굿즈 판매",
-      "amount": 350000
+      "amount": 350000,
+      "domain": "creative"
     },
     {
       "date": "2026-02-17",
       "type": "expense",
       "category": "작업비",
       "description": "인쇄 및 재료비",
-      "amount": 145000
+      "amount": 145000,
+      "domain": "creative"
     },
     {
       "date": "2026-03-02",
       "type": "income",
       "category": "커미션",
       "description": "방송용 일러스트",
-      "amount": 700000
+      "amount": 700000,
+      "domain": "creative"
     },
     {
       "date": "2026-03-09",
       "type": "expense",
       "category": "생활비",
       "description": "생활비",
-      "amount": 260000
+      "amount": 260000,
+      "domain": "personal"
     },
     {
       "date": "2026-04-06",
       "type": "income",
       "category": "굿즈 판매",
       "description": "온라인 판매",
-      "amount": 420000
+      "amount": 420000,
+      "domain": "creative"
     },
     {
       "date": "2026-04-18",
       "type": "expense",
       "category": "작업비",
       "description": "굿즈 제작비",
-      "amount": 190000
+      "amount": 190000,
+      "domain": "creative"
     },
     {
       "date": "2026-05-04",
       "type": "income",
       "category": "커미션",
       "description": "캐릭터 디자인",
-      "amount": 850000
+      "amount": 850000,
+      "domain": "creative"
     },
     {
       "date": "2026-05-19",
       "type": "expense",
       "category": "생활비",
       "description": "생활비",
-      "amount": 280000
+      "amount": 280000,
+      "domain": "personal"
     },
     {
       "date": "2026-06-02",
       "type": "income",
       "category": "커미션",
       "description": "일러스트 외주",
-      "amount": 540000
+      "amount": 540000,
+      "domain": "creative"
     },
     {
       "date": "2026-06-14",
       "type": "income",
       "category": "굿즈 판매",
       "description": "굿즈 판매",
-      "amount": 260000
+      "amount": 260000,
+      "domain": "creative"
     },
     {
       "date": "2026-06-20",
       "type": "expense",
       "category": "작업비",
       "description": "인쇄비",
-      "amount": 160000
+      "amount": 160000,
+      "domain": "creative"
+    },
+    {
+      "date": "2026-01-22",
+      "type": "expense",
+      "domain": "creative",
+      "category": "재료비",
+      "description": "일러스트 작업용 소모품",
+      "amount": 38000
+    },
+    {
+      "date": "2026-03-18",
+      "type": "income",
+      "domain": "creative",
+      "category": "캐릭터 디자인",
+      "description": "캐릭터 디자인 추가 의뢰",
+      "amount": 280000
+    },
+    {
+      "date": "2026-04-24",
+      "type": "expense",
+      "domain": "creative",
+      "category": "플랫폼 수수료",
+      "description": "커미션 플랫폼 수수료",
+      "amount": 42000
+    },
+    {
+      "date": "2026-05-26",
+      "type": "income",
+      "domain": "creative",
+      "category": "일러스트 외주",
+      "description": "개인 방송용 일러스트",
+      "amount": 320000
+    },
+    {
+      "date": "2026-06-25",
+      "type": "expense",
+      "domain": "creative",
+      "category": "행사 참가비",
+      "description": "일러스트 페어 참가 준비",
+      "amount": 85000
+    },
+    {
+      "date": "2026-06-28",
+      "type": "income",
+      "domain": "creative",
+      "category": "굿즈 판매",
+      "description": "온라인 굿즈 추가 판매",
+      "amount": 145000
+    },
+    {
+      "date": "2026-02-22",
+      "type": "expense",
+      "domain": "personal",
+      "category": "교통·통신",
+      "description": "교통비 및 통신비",
+      "amount": 65000
+    },
+    {
+      "date": "2026-05-29",
+      "type": "expense",
+      "domain": "personal",
+      "category": "생활비",
+      "description": "식비 및 생활용품",
+      "amount": 92000
     }
   ],
   "monthly_goals": {
