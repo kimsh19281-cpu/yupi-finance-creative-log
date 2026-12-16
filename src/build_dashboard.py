@@ -109,7 +109,7 @@ def make_html(holdings,summary,market):
         rows+=f'<tr><td>{html.escape(h["ticker"])}</td><td>{html.escape(h["name"])}</td><td>{h["quantity"]:,.4g}</td><td>{money(h["avg_cost"],cur)}</td><td>{money(h["current_price"],cur)}</td><td>{money(h["value"],cur)}</td><td>{money(h["profit"],cur)} ({h["rate"]:.2f}%)</td><td>{h["weight"]:.1f}%</td><td>{money(h["realized"],cur)}</td></tr>'
     fetched=summary.get("quote_time") or "No quote timestamp"
     source=summary.get("source") or "Yahoo Finance chart endpoint (unofficial)"
-    status="Live quote data" if holdings else "No open holdings"
+    status="Latest available quote data" if holdings else "No open holdings"
     history_img='<img src="charts/price_history.png" alt="1-year market price history">'
     html_doc=f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YUPI Finance & Creative Log</title>
 <style>
