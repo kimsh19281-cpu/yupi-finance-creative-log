@@ -1,0 +1,181 @@
+{
+  "settings": {
+    "currency": "KRW",
+    "initial_investment": 10000000,
+    "data_notice": "모든 투자·수입·지출 데이터는 대시보드 기능 시연을 위한 가상 데이터입니다."
+  },
+  "investments": [
+    {
+      "ticker": "SIM-SP500",
+      "name": "YUPI 미국S&P500 ETF",
+      "category": "해외ETF",
+      "quantity": 20,
+      "buy_price": 50000,
+      "current_price": 53500
+    },
+    {
+      "ticker": "SIM-NASDAQ",
+      "name": "YUPI 나스닥100 ETF",
+      "category": "해외ETF",
+      "quantity": 12,
+      "buy_price": 70000,
+      "current_price": 74200
+    },
+    {
+      "ticker": "SIM-KOSPI",
+      "name": "YUPI 코스피200 ETF",
+      "category": "국내ETF",
+      "quantity": 30,
+      "buy_price": 30000,
+      "current_price": 31200
+    },
+    {
+      "ticker": "SIM-TECH",
+      "name": "YUPI 테크놀로지",
+      "category": "국내종목",
+      "quantity": 15,
+      "buy_price": 42000,
+      "current_price": 39800
+    },
+    {
+      "ticker": "SIM-BOND",
+      "name": "YUPI 안정채권 ETF",
+      "category": "국내ETF",
+      "quantity": 25,
+      "buy_price": 20000,
+      "current_price": 20300
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-01-05",
+      "type": "income",
+      "category": "커미션",
+      "description": "일러스트 외주",
+      "amount": 450000
+    },
+    {
+      "date": "2026-01-12",
+      "type": "income",
+      "category": "굿즈 판매",
+      "description": "온라인 굿즈 판매",
+      "amount": 180000
+    },
+    {
+      "date": "2026-01-15",
+      "type": "expense",
+      "category": "생활비",
+      "description": "식비 및 교통비",
+      "amount": 220000
+    },
+    {
+      "date": "2026-02-03",
+      "type": "income",
+      "category": "커미션",
+      "description": "캐릭터 일러스트",
+      "amount": 620000
+    },
+    {
+      "date": "2026-02-10",
+      "type": "income",
+      "category": "굿즈 판매",
+      "description": "행사 굿즈 판매",
+      "amount": 350000
+    },
+    {
+      "date": "2026-02-17",
+      "type": "expense",
+      "category": "작업비",
+      "description": "인쇄 및 재료비",
+      "amount": 145000
+    },
+    {
+      "date": "2026-03-02",
+      "type": "income",
+      "category": "커미션",
+      "description": "방송용 일러스트",
+      "amount": 700000
+    },
+    {
+      "date": "2026-03-09",
+      "type": "expense",
+      "category": "생활비",
+      "description": "생활비",
+      "amount": 260000
+    },
+    {
+      "date": "2026-04-06",
+      "type": "income",
+      "category": "굿즈 판매",
+      "description": "온라인 판매",
+      "amount": 420000
+    },
+    {
+      "date": "2026-04-18",
+      "type": "expense",
+      "category": "작업비",
+      "description": "굿즈 제작비",
+      "amount": 190000
+    },
+    {
+      "date": "2026-05-04",
+      "type": "income",
+      "category": "커미션",
+      "description": "캐릭터 디자인",
+      "amount": 850000
+    },
+    {
+      "date": "2026-05-19",
+      "type": "expense",
+      "category": "생활비",
+      "description": "생활비",
+      "amount": 280000
+    },
+    {
+      "date": "2026-06-02",
+      "type": "income",
+      "category": "커미션",
+      "description": "일러스트 외주",
+      "amount": 540000
+    },
+    {
+      "date": "2026-06-14",
+      "type": "income",
+      "category": "굿즈 판매",
+      "description": "굿즈 판매",
+      "amount": 260000
+    },
+    {
+      "date": "2026-06-20",
+      "type": "expense",
+      "category": "작업비",
+      "description": "인쇄비",
+      "amount": 160000
+    }
+  ],
+  "monthly_goals": {
+    "income": 1000000,
+    "net_profit": 500000,
+    "completed_projects": 4
+  },
+  "projects": [
+    {
+      "name": "버튜버 캐릭터 디자인",
+      "type": "Illustration",
+      "status": "진행 중",
+      "progress": 70
+    },
+    {
+      "name": "여름 굿즈 라인업",
+      "type": "Character Goods",
+      "status": "제작 중",
+      "progress": 45
+    },
+    {
+      "name": "개인 오리지널 캐릭터",
+      "type": "Personal Project",
+      "status": "기획 중",
+      "progress": 25
+    }
+  ]
+}
