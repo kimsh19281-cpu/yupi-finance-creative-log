@@ -1,13 +1,13 @@
 {
   "source": "Yahoo Finance chart endpoint (unofficial; may be delayed)",
-  "fetched_at": "2026-12-23T14:21:27.506076+00:00",
+  "fetched_at": "2026-12-23T15:14:28.764920+00:00",
   "quotes": {
     "AAPL": {
-      "price": 341.54,
+      "price": 341.86,
       "currency": "USD",
       "exchange": "NMS",
       "short_name": "Apple Inc.",
-      "market_time": "2026-12-22T21:00:01+00:00",
+      "market_time": "2026-12-23T15:14:27+00:00",
       "history": [
         {
           "date": "2025-12-23",
@@ -1008,15 +1008,19 @@
         {
           "date": "2026-12-21",
           "close": 342.010009765625
+        },
+        {
+          "date": "2026-12-23",
+          "close": 341.8599853515625
         }
       ]
     },
     "QQQ": {
-      "price": 669.19,
+      "price": 672.815,
       "currency": "USD",
       "exchange": "NGM",
       "short_name": "Invesco QQQ Trust, Series 1",
-      "market_time": "2026-12-22T21:00:00+00:00",
+      "market_time": "2026-12-23T15:14:28+00:00",
       "history": [
         {
           "date": "2025-12-23",
@@ -2017,6 +2021,10 @@
         {
           "date": "2026-12-21",
           "close": 677.989990234375
+        },
+        {
+          "date": "2026-12-23",
+          "close": 672.8151245117188
         }
       ]
     }
