@@ -1,6 +1,6 @@
 {
   "source": "Yahoo Finance chart endpoint (unofficial; may be delayed)",
-  "fetched_at": "2026-12-24T11:14:47.398669+00:00",
+  "fetched_at": "2026-12-24T12:03:53.694159+00:00",
   "quotes": {
     "AAPL": {
       "price": 342.43,
